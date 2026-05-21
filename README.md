@@ -1,2 +1,2 @@
-# Learning-CSS---SENAI
+# Learning-CSS-SENAI
 Starting with CSS - SENAI
